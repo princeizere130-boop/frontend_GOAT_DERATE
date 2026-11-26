@@ -1,4 +1,3 @@
-
 import { useState, type ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
 
@@ -238,7 +237,6 @@ function PlayerImage({
 export function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-[var(--page)] text-[var(--text)]">
- <IPTECHAd />
       {/* HERO SECTION */}
       <section className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 md:px-8 lg:grid-cols-2 lg:py-24">
 
@@ -520,6 +518,9 @@ export function Home() {
           </div>
         </div>
       </section>
+
+      {/* SPONSORED: IPTECH */}
+      <IPTECHAd />
 
       {/* EXPLORE FEATURES */}
       <section className="mx-auto max-w-7xl px-5 py-20 md:px-8">
